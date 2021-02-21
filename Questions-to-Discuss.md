@@ -3,3 +3,7 @@
 Add/edit this page to ask and answer any questions we should discuss as a group
 
 ### Algorithms (Nishant)
+
+1. Should the initial fit calculate the similarity matrix between all users? And then subsequent changes to the matrix cause the relevant rows to be updated?
+
+1. The cosin similarity algorithm will generate a list of users most similar to the given user. We can then do some rudimentary prediction of ratings for the given user. Given this, what is the threshold of rating at which we show an unrated movie as a recommendation? Is it all movies we predict the user would rate 3 and above? 4 and above? 5?
