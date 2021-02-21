@@ -2,6 +2,7 @@
 
 Add/edit this page to ask and answer any questions we should discuss as a group
 
+## Feb 22 (Monday)
 ### Algorithms (Nishant)
 
 1. Should the initial fit calculate the similarity matrix between all users? And then subsequent changes to the matrix cause the relevant rows to be updated?
