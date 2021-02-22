@@ -14,4 +14,4 @@ Add/edit this page to ask and answer any questions we should discuss as a group
 1. Should we use the mean-centered variation of the cosin-similarity algorithm?
 
 ### Dataset (Prajna)
-1. How do we establish bias in the MovieLens dataset? Could we proxy genres as bias? (This needs a lot more thinking and dataset manipulation)
+1. Should we proxy genres as bias? (Larger goals: Establish bias in the MovieLens dataset while ensuring the user-item interactions have underlying trends) This needs a lot more thinking and dataset manipulation to identify what trends currently exist.
