@@ -12,3 +12,6 @@ Add/edit this page to ask and answer any questions we should discuss as a group
 1. Users can be very similar to each other if they've only rated one movie. Should we have a threshold for number of movies rated in common before considering a similarity?
 
 1. Should we use the mean-centered variation of the cosin-similarity algorithm?
+
+### Dataset (Prajna)
+1. How do we establish bias in the MovieLens dataset? Could we proxy genres as bias? (This needs a lot more thinking and dataset manipulation)
